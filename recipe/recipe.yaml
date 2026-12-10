@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "7.0"
+  version: "7.1"
 
 package:
   name: zope.tales
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zope.tales/zope_tales-${{ version }}.tar.gz
-  sha256: 8f09b52085334fd8e4195e40b766d5eef2021dba4a254c397ec5f2d5ccc1b677
+  sha256: b72599b7f9b8a20f321d03bc5f97c4e4b3a3dce5ab190dadd8fb6c30e037a13c
 
 build:
   number: 0
