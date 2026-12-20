@@ -23,7 +23,6 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - setuptools
     - zope.interface
 
 tests:
